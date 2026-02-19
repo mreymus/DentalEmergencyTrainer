@@ -1,0 +1,117 @@
+# Xcode
+#
+build/
+DerivedData/
+*.pbproj.user
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+
+# Swift Package Manager
+#
+Packages/
+*.xcodeproj
+
+# CocoaPods
+#
+Pods/
+Podfile.lock
+
+# Carthage
+#
+Carthage/
+Checkouts/
+
+# Fastlane
+#
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Local configuration files
+#
+*.swiftpm
+*.swiftpm/configuration
+
+# Xcode project files
+#
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Build generated
+#
+*.build/
+
+# Various settings
+#
+.DS_Store
+
+# User-specific files
+#
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Debug and release builds
+#
+*.app
+*.dSYM.zip
+*.dSYM
+
+# Environment variables
+#
+.env
+.env.local
+.env.*.local
+
+# IDE specific files
+#
+.idea/
+*.swp
+*.swo
+
+# API Keys and sensitive data
+#
+*.p12
+*.cer
+*.pem
+*.key
+
+# Xcode cache and derived data
+#
+*.xcactivitylog
+*.xcdatamodeld
+*.xcmappingmodel
+
+# Test and coverage results
+#
+*.gcno
+*.gcda
+*.lcov
+
+# SwiftLint
+#
+.swiftlint.yml
+
+# Local overrides
+#
+*.local
+
+# Xcode 15+ specific
+#
+.xcworkspace/contents.xcworkspacedata
+.xcworkspace/xcshareddata/
+
+# Simulator data
+#
+*.simulator/
+
+# Project-specific ignores
+#
+DentalEmergencyTrainer.xcodeproj/project.xcworkspace/xcuserdata/
+DentalEmergencyTrainer.xcodeproj/xcuserdata/
