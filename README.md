@@ -77,14 +77,25 @@ DentalEmergencyTrainer/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DentalEmergencyTrainer.git
+git clone https://github.com/mreymus/DentalEmergencyTrainer.git
 cd DentalEmergencyTrainer
 open DentalEmergencyTrainer.xcodeproj
 ```
 
 ### 2. Configure API keys
 
-Open `DentalEmergencyTrainer/Services/MistralService.swift` and replace the placeholder:
+> ⚠️ **Security notice — read before entering any keys**
+>
+> This repository is a **local test build** intended for personal evaluation with your own API credentials. The source files contain clearly labelled placeholders (`INSERT_YOUR_…`) rather than real keys, so no secrets are committed.
+>
+> **Do not commit real API keys to source control.** Before sharing a fork or deploying the app in any form, move all credentials out of the source files and into a secure storage mechanism:
+> - **iOS Keychain** (`SecItemAdd` / `SecItemCopyMatching`) — the platform-native, encrypted credential store; recommended for production
+> - **Environment variables / `.xcconfig` file** — inject keys at build time and add the config file to `.gitignore`
+> - **Remote configuration service** — fetch credentials at runtime from a secured backend (e.g., Firebase Remote Config, your own authenticated endpoint)
+>
+> Never push a `.swift` file containing a real API key to a public or private repository.
+
+Open `DentalEmergencyTrainer/Services/MistralService.swift` and replace the placeholder with your Mistral API key:
 
 ```swift
 private let apiKey = "INSERT_YOUR_MISTRAL_API_KEY"
